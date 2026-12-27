@@ -1,0 +1,41 @@
+{
+  "id": "4790c9caf6",
+  "slug": "december-update-2026",
+  "title": "December update: wars, peace talks and a new minimap",
+  "summary": "A war window with a war score, peace talks, smarter AI armies and a minimap.",
+  "cover": null,
+  "lang": "en",
+  "date": "2026-12-27T15:26:44.000Z",
+  "blocks": [
+    {
+      "id": "19b4b4ce42",
+      "type": "paragraph",
+      "text": "December's work on Dust of War went mostly into how wars start, go and end."
+    },
+    {
+      "id": "eeb5a523c5",
+      "type": "paragraph",
+      "text": "**War and peace.** Every war now has its own window with losses, exhaustion, morale and overall progress. The war score grows with your advance, enemy casualties and captured cities, and it matters at the peace talks."
+    },
+    {
+      "id": "e0c928ff47",
+      "type": "paragraph",
+      "text": "**Smarter armies.** AI countries free their own land first, retreat along safe routes and finish off encircled troops. Armies no longer get pushed into the sea."
+    },
+    {
+      "id": "802c722dbf",
+      "type": "paragraph",
+      "text": "**AI leaders.** Countries can run on different language model providers, including local ones."
+    },
+    {
+      "id": "4ea109b4e8",
+      "type": "paragraph",
+      "text": "**Interface.** The game now has a minimap, a new main menu and a new scenario selection screen."
+    },
+    {
+      "id": "4cc62f8539",
+      "type": "paragraph",
+      "text": "The game is still in development. More updates are coming."
+    }
+  ]
+}

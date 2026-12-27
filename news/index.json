@@ -1,4 +1,23 @@
 {
-  "updated": "2026-11-14T16:11:11.913Z",
-  "articles": []
+  "updated": "2026-12-27T15:26:44.000Z",
+  "articles": [
+    {
+      "id": "4790c9caf6",
+      "slug": "december-update-2026",
+      "title": "December update: wars, peace talks and a new minimap",
+      "summary": "A war window with a war score, peace talks, smarter AI armies and a minimap.",
+      "cover": null,
+      "lang": "en",
+      "date": "2026-12-27T15:26:44.000Z"
+    },
+    {
+      "id": "4da5293a40",
+      "slug": "december-update-2026-ru",
+      "title": "Декабрьское обновление: войны, мирные переговоры и мини-карта",
+      "summary": "Окно войны со счётом, мирные переговоры, более умные армии ИИ и мини-карта.",
+      "cover": null,
+      "lang": "ru",
+      "date": "2026-12-27T15:26:44.000Z"
+    }
+  ]
 }
